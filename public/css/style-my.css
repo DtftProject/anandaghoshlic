@@ -1,0 +1,37 @@
+
+        .VIpgJd-ZVi9od-xl07Ob-OEVmcd {
+            border: 1px solid #eb363a !important;
+            border-radius: 17px !important;
+            box-shadow: none !important;
+          }
+        
+          .VIpgJd-ZVi9od-vH1Gmf {
+            background-color: #fff !important;
+            border: none !important;
+            padding: 5px !important;
+          }
+        
+          .dropdown-item:focus,
+          .dropdown-item:hover {
+            color: #1e2125;
+            background-color: #fff !important;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 2px;
+          }
+        
+          .newSubmenu {
+            text-decoration: none !important;
+          }
+        
+          .arrow-down {
+            width: 10px;
+            opacity: 0.5;
+            position: absolute;
+            right: 10px;
+            top: 11px;
+          }
+        
+          .newSubmenu {
+            position: relative;
+          }
