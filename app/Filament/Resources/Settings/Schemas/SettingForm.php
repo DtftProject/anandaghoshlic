@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Settings\Schemas;
 
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Repeater;
 use Filament\Schemas\Schema;
 
@@ -18,6 +19,12 @@ class SettingForm
                 Textarea::make('description')
                     ->default(null)
                     ->columnSpanFull(),
+                FileUpload::make('logo')
+                ->label('Site Logo')
+                ->image() // only allows image upload
+                ->directory('settings') // optional: uploads to storage/app/public/settings
+                ->visibility('public') // required if you want to access via URL
+                ->maxSize(2048), // 2 MB limit
                 TextInput::make('phone')
                     ->tel()
                     ->default(null),

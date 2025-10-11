@@ -14,6 +14,7 @@ class Setting extends Model
             'email',
             'address',
             'social_links',
+            'logo',
         ];
 
         protected $casts = [
