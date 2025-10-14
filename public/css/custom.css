@@ -1,0 +1,180 @@
+
+            button.carousel-control-prev {
+                left: -130px;
+            }
+        
+            .carousel-control-prev-icon {
+                filter: invert(1);
+            }
+        
+            button.carousel-control-next {
+                right: -130px;
+            }
+        
+            .carousel-control-next-icon {
+                filter: invert(1);
+            }
+
+            .chairman-new-section {
+                display: none;
+            }
+        
+            .about-tab-section {
+                display: none;
+            }
+        
+            .bd-features__area {
+                background-image: none !important;
+            }
+        
+            #dailyDoesSection {
+                display: none;
+            }
+            .buysectiondiv{
+            text-align: end;
+            display: flex;
+            justify-content: end;
+            margin-left: 64px;
+            }
+
+            .VIpgJd-ZVi9od-vH1Gmf:before {
+              position: absolute !important;
+              content: "" !important;
+              background: white !important;
+              width: 100% !important;
+              height: 100% !important;
+              top: 0 !important;
+              right: 0 !important;
+            }
+        
+            .VIpgJd-ZVi9od-vH1Gmf table {
+              position: relative;
+            }
+        
+            div#\:1\.menuBody {
+              border: 1px solid transparent !important;
+            }
+        
+            .google_translate_element .VIpgJd-ZVi9od-vH1Gmf {
+              background-color: transparent !important;
+              text-decoration: none;
+              border: 1px solid transparent !important;
+              overflow: visible;
+              padding: 4px;
+              width: 115px !important;
+              min-width: 115px !important;
+            }
+        
+            .top-english .english {
+              display: block;
+            }
+        
+            .top-english .hindi {
+              display: none;
+            }
+        
+            .top-hindi .english {
+              display: none;
+            }
+        
+            .top-hindi .hindi {
+              display: block;
+            }
+
+        .VIpgJd-ZVi9od-xl07Ob-OEVmcd {
+            border: 1px solid #eb363a !important;
+            border-radius: 17px !important;
+            box-shadow: none !important;
+          }
+        
+          .VIpgJd-ZVi9od-vH1Gmf {
+            background-color: #fff !important;
+            border: none !important;
+            padding: 5px !important;
+          }
+        
+          .dropdown-item:focus,
+          .dropdown-item:hover {
+            color: #1e2125;
+            background-color: #fff !important;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 2px;
+          }
+        
+          .newSubmenu {
+            text-decoration: none !important;
+          }
+        
+          .arrow-down {
+            width: 10px;
+            opacity: 0.5;
+            position: absolute;
+            right: 10px;
+            top: 11px;
+          }
+        
+          .newSubmenu {
+            position: relative;
+          }
+
+            .mr-1 {
+              margin-right: 5px !important;
+            }
+        
+            iframe.VIpgJd-ZVi9od-xl07Ob-OEVmcd.skiptranslate {
+              position: absolute;
+              z-index: 9999;
+            }
+        
+            .goog-te-gadget {
+              color: transparent !important;
+              height: 24px;
+            }
+        
+            .phoneicon {
+              transform: rotate(107deg);
+            }
+        
+            .footer-widget ul li {
+              display: flex;
+              margin: 0;
+              align-items: center;
+              transition: 0.3s;
+            }
+        
+            .sigma_footer-bottom ul li,
+            ol li {
+              margin: 0;
+              display: flex;
+              align-items: center;
+              gap: 7px;
+            }
+
+            .animated {
+              animation-duration: 1s;
+              animation-fill-mode: both;
+            }
+        
+            .VIpgJd-ZVi9od-vH1Gmf:before {
+              position: absolute;
+              content: "";
+              background: white;
+              width: 100%;
+              height: 100%;
+              top: 0;
+              right: 0;
+            }
+        
+            .VIpgJd-ZVi9od-vH1Gmf table {
+              position: relative;
+            }
+
+                                                .selectTab {
+                                                    height: 45px;
+                                                    padding: 10px;
+                                                    margin-bottom: 10px;
+                                                    background-color: cornsilk;
+                                                }
+
+                                            

@@ -21,6 +21,10 @@ class BannersTable
                 TextColumn::make('subtitle')
                     ->searchable(),
                 ImageColumn::make('image'),
+                TextColumn::make('menu.title')
+                    ->label('Menu')
+                    ->sortable()
+                    ->searchable(),
                 TextColumn::make('button_text')
                     ->searchable(),
                 TextColumn::make('button_link')

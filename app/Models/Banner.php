@@ -15,10 +15,16 @@ class Banner extends Model
         'image',
         'button_text',
         'button_link',
+        'menu_id',
         'is_active',
     ];
 
     protected $casts = [
         'is_active' => 'boolean',
     ];
+
+    public function menu()
+    {
+        return $this->belongsTo(Menu::class);
+    }
 }
