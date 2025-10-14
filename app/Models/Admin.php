@@ -4,13 +4,14 @@ namespace App\Models;
 
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Spatie\Permission\Traits\HasRoles;
 use Filament\Models\Contracts\FilamentUser;
 use Filament\Panel;
 use Illuminate\Support\Str;
 
 class Admin extends Authenticatable implements FilamentUser
 {
-    use Notifiable;
+    use Notifiable,Notifiable ,HasRoles;
 
     protected $guard = 'admin';
 

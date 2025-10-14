@@ -6504,40 +6504,41 @@
                                     </div>
                                 </div> -->
                                 @forelse($products as $product)
-                        <div class="col-lg-3 col-md-6 col-12 mb-product-custom marginBottom">
-                            <div class="product-final-grid-box product-item">
-                                <div class="product-final-img productCardImg">
+                                    <div class="col-lg-3 col-md-6 col-12 mb-product-custom marginBottom">
+                                        <div class="product-final-grid-box product-item">
+                                            <div class="product-final-img productCardImg">
 
-                                    <!-- Product Details Link -->
-                                    <a href="{{ url('product-details/' . $product->id) }}">
-                                        <img class="first-image"
-                                            src="{{ asset('storage/' . $product->image) }}"
-                                            alt="{{ $product->name }}"
-                                            onerror="this.onerror=null; this.src='{{ asset('images/default.png') }}';">
+                                                <!-- Product Details Link -->
+                                               
+                                                <a href="{{ route('front.product.details', $product->slug) }}">
+                                                    <img class="first-image"
+                                                        src="{{ asset('storage/' . $product->image) }}"
+                                                        alt="{{ $product->name }}"
+                                                        onerror="this.onerror=null; this.src='{{ asset('images/default.png') }}';">
 
-                                        <!-- If you have a second image, you can use description_points or benefits as fallback -->
-                                        <img class="second-image"
-                                            src="{{ asset('storage/' . $product->image) }}"
-                                            alt="{{ $product->name }}"
-                                            onerror="this.onerror=null; this.src='{{ asset('images/default.png') }}';">
-                                    </a>
+                                                    <!-- If you have a second image, you can use description_points or benefits as fallback -->
+                                                    <img class="second-image"
+                                                        src="{{ asset('storage/' . $product->image) }}"
+                                                        alt="{{ $product->name }}"
+                                                        onerror="this.onerror=null; this.src='{{ asset('images/default.png') }}';">
+                                                </a>
+                                            </div>
+
+                                            <div class="product-final-text producHeadText">
+                                                <h3><a>{{ $product->name }}</a></h3>
+
+                                                <a href="{{ route('front.product.details', $product->slug) }}"
+                                                    class="productfinalBtn product productListBtn">
+                                                    View More
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                            @empty
+                                <div class="col-12 text-center py-5">
+                                    <h4>No products found in this category.</h4>
                                 </div>
-
-                                <div class="product-final-text producHeadText">
-                                    <h3><a>{{ $product->name }}</a></h3>
-
-                                    <a href="{{ url('product-details/' . $product->id) }}"
-                                        class="productfinalBtn product productListBtn">
-                                        View More
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    @empty
-                        <div class="col-12 text-center py-5">
-                            <h4>No products found in this category.</h4>
-                        </div>
-                    @endforelse
+                            @endforelse
                             </div>
 
                         </div>

@@ -14,5 +14,11 @@ class Menu extends Model
         'url',
         'order',
         'parent_id',
+        'menu_category_id',
     ];
+
+    public function category()
+    {
+        return $this->belongsTo(MenuCategory::class, 'menu_category_id');
+    }
 }
