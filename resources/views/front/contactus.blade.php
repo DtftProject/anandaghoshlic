@@ -1,4 +1,5 @@
  @extends('layouts.app')
+ @section('content')
 <section class="contactSection" style="background-image: url('{{ asset('storage/68148e7186b37.png') }}')">
         <div class="contactPage container">
             <div class="row">
@@ -92,3 +93,4 @@
             </div>
         </div>
     </section>
+ @endsection

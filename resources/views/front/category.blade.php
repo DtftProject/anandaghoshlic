@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('content')
 <section class="customBreadcrumb" 
          style="background-image: url('{{ asset('storage/background-image.jpeg') }}')">
     <div>Product Category</div>
@@ -34,3 +35,5 @@
             </div>
         </div>
     </section>
+
+     @endsection

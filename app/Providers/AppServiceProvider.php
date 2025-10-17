@@ -1,8 +1,10 @@
 <?php
 
 namespace App\Providers;
-
 use Illuminate\Support\ServiceProvider;
+use Illuminate\Support\Facades\View;
+use App\Models\Menu;
+use App\Models\Setting;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -19,6 +21,15 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        $menus = Menu::with('children')
+        ->whereNull('parent_id')
+        ->orderBy('order')
+        ->get();
+        $settings = Setting::first();
+        // View::share('menus', $menus);
+         View::share([
+            'menus' => $menus,
+            'settings' => $settings,
+        ]);
     }
 }

@@ -1,0 +1,50 @@
+/* Sidebar */
+.fi-sidebar {
+    background-color: #003366 !important; /* Ananda Blue */
+}
+
+.fi-sidebar-item a {
+    color: #fff !important;
+}
+
+/* Sidebar hover */
+.fi-sidebar-item a:hover,
+.fi-sidebar-item a[aria-current="page"] {
+    background-color: #e41e26 !important; /* Ananda Red */
+    color: #fff !important;
+}
+
+/* Sidebar Logo */
+.fi-sidebar-brand img {
+    height: 40px !important; /* fixed height */
+    width: auto !important;
+}
+
+/* Topbar */
+.fi-topbar {
+    background-color: #e41e26 !important;
+    color: white !important;
+}
+
+.fi-topbar .fi-brand img {
+    height: 40px !important;
+    width: auto !important;
+}
+
+/* Buttons */
+.fi-btn-primary {
+    background-color: #e41e26 !important;
+    color: #fff !important;
+}
+
+/* Cards, content, tables */
+.fi-card,
+.fi-content,
+table {
+    font-size: 0.875rem !important;
+}
+
+/* Login page */
+.fi-login-page {
+    background: linear-gradient(135deg, #003366 0%, #e41e26 100%);
+}

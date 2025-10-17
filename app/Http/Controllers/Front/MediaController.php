@@ -85,4 +85,14 @@ class MediaController extends Controller
     {
         return view('front.our_stores');
     }
+
+    public function recipes()
+    {
+        return view('front.recipes');
+    }
+
+    public function recipeDetails(Request $request)
+    {
+        return view('front.recipe_details');
+    }
 }

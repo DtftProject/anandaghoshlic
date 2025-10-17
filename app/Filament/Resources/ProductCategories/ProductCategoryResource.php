@@ -22,6 +22,7 @@ class ProductCategoryResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'App\Models\ProductCategory';
      protected static ?string $navigationParentItem = 'Products';
+    protected static ?string $navigationLabel = 'Category';
     public static function form(Schema $schema): Schema
     {
         return ProductCategoryForm::configure($schema);

@@ -16,7 +16,7 @@
 
                   <!---->
                   <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 d-flex justify-content-center mobile-para">
-                    <div class="footerNew-about ">                                                                                                  We at Ananda Dairy are a devoted, dedicated, and motivated workforce trained to ensure the procurement of good quality milk, manufacturing and supply of milk & milk products consistently that conform to contractual and legal requirements to achieve the highest level of customer satisfaction. </div>
+                    <div class="footerNew-about ">                                 {{ $settings->description }}                                                                  </div>
                   </div>
                   <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 d-flex justify-content-center mobile-box-footer">
                     <div class="footerNew-contact-container col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
@@ -24,8 +24,7 @@
                         <div data-aos="fade-down" class="aos-init aos-animate">
                           <div class="contactInfoHead">Write us</div>
                           <div class="contactInfoText">
-                            <!-- <p>customercare@ananda.in</p> -->
-                            <p><a href="mailto:customercare@ananda.in">customercare@ananda.in</a></p>
+                            <p><a href="mailto:customercare@ananda.in">{{ $settings->email }}</a></p>
                           </div>
                         </div>
                       </div>
@@ -33,7 +32,7 @@
                         <div data-aos="fade-down" class="aos-init aos-animate">
                           <div class="contactInfoHead">Address</div>
                           <div class="contactInfoText">
-                            <p>                      H-112, Sector 63 Rd, H Block, Sector 63, Noida, Uttar Pradesh 201301</p>
+                            <p>                     {{ $settings->address }}</p>
                           </div>
                         </div>
                       </div>
@@ -42,7 +41,7 @@
                           <div class="contactInfoHead">Phone</div>
                           <div class="contactInfoText">
                             <!-- <p>9582775555</p> -->
-                            <p><a href="tel:9582775555">9582775555</a></p>
+                            <p><a href="tel:{{ $settings->phone }}">{{ $settings->phone }}</a></p>
                           </div>
                         </div>
 
@@ -53,13 +52,41 @@
                   <div class="footerNew-SocialMedia-Container  col-12 col-md-12 col-lg-12 col-xl-12">
                     <div class="col-12 col-md-4 col-lg-4 col-xl-4">
                       <div class="socialMedia-container">
-                      <div class="mediaIcon"><a href="https://www.facebook.com/AnandaDairy"><i class="fab fa-facebook-f socialMediaIcon"></i></a></div>
+                       <div class="socialMedia-container">
+                            @if(!empty($settings->social_links))
+                              @foreach ($settings->social_links as $link)
+                                <div class="mediaIcon">
+                                  <a href="{{ $link['url'] }}" target="_blank">
+                                    @switch(strtolower($link['platform']))
+                                        @case('facebook')
+                                            <i class="fab fa-facebook-f socialMediaIcon"></i>
+                                            @break
+                                        @case('instagram')
+                                            <i class="fab fa-instagram socialMediaIcon"></i>
+                                            @break
+                                        @case('linkedin')
+                                            <i class="fab fa-linkedin socialMediaIcon"></i>
+                                            @break
+                                        @case('twitter')
+                                            <i class="fa-brands fa-x-twitter socialMediaIcon"></i>
+                                            @break
+                                        @case('youtube')
+                                            <i class="fab fa-youtube socialMediaIcon"></i>
+                                            @break
+                                        @default
+                                            <span>{{ $link['platform'] }}</span>
+                                    @endswitch
+                                  </a>
+                                </div>
+                              @endforeach
+                            @endif
+                      <!-- <div class="mediaIcon"><a href="https://www.facebook.com/AnandaDairy"><i class="fab fa-facebook-f socialMediaIcon"></i></a></div>
                         <div class="mediaIcon"><a href="https://www.instagram.com/anandadairy/"><i class="fa-brands fa-instagram socialMediaIcon"></i></a></div>
                         <div class="mediaIcon"><a href="https://in.linkedin.com/company/ananda-dairy-i-ltd"><i class="fa-brands fa-linkedin socialMediaIcon"></i></a></div>
                         <div class="mediaIcon"><a href="https://x.com/AnandaDairy"><i class="fa-brands fa-square-x-twitter socialMediaIcon"></i></a></div>
                         
-                        <div class="mediaIcon"><a href="https://www.youtube.com/channel/UCDZAixz27RM3ZwhC-CXUgBw"><i class="fa-brands fa-youtube socialMediaIcon"></i></a></div>
-                      </div>
+                        <div class="mediaIcon"><a href="https://www.youtube.com/channel/UCDZAixz27RM3ZwhC-CXUgBw"><i class="fa-brands fa-youtube socialMediaIcon"></i></a></div>-->
+                      </div> 
                     </div>
                   </div>
 

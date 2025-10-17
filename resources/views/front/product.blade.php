@@ -1,6 +1,7 @@
 @extends('layouts.app')
+@section('content')
 
-<section class="product-grid-section">
+<!-- <section class="product-grid-section"> -->
     <div class="container-fluid custom-product-container">
 
         <div class="row">
@@ -6557,4 +6558,6 @@
             </div>
         </div>
     </div>
-</section>
+<!-- </section> -->
+
+ @endsection

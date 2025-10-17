@@ -36,6 +36,9 @@ Route::get('/milk_procurement', [MediaController::class, 'milkprocurement'])
 Route::get('/gaushala', [MediaController::class, 'gaushala'])->name('front.gaushala');
 Route::get('/events_details', [MediaController::class, 'showEvent'])->name('front.events.show');
 Route::get('/our_stores', [MediaController::class, 'ourStores'])->name('front.stores');
+Route::get('/recipes', [MediaController::class, 'recipes'])->name('front.recipes');
+Route::get('/recipes_details', [MediaController::class, 'recipeDetails'])->name('front.recipes.details');
+
 
 // Route::get('/', function () {
 //     return view('welcome');
