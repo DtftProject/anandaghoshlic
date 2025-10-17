@@ -1,0 +1,17 @@
+:root {
+    --filament-primary-color: #e41e26; /* Ananda Red */
+    --filament-secondary-color: #003366; /* Deep Blue */
+    --filament-accent-color: #ffffff; /* White */
+}
+
+/* Optional: Rounded buttons, red accent on sidebar hover */
+.fi-sidebar-item a:hover {
+    background-color: var(--filament-primary-color) !important;
+    color: #fff !important;
+}
+
+/* Header color */
+.fi-topbar {
+    background-color: var(--filament-primary-color) !important;
+    color: #fff;
+}

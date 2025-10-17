@@ -6,6 +6,8 @@ use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Schema;
+use Filament\Forms\Components\Select;
+use App\Models\Menu;
 
 class BannerForm
 {
@@ -27,6 +29,11 @@ class BannerForm
                     ->default(null),
                 TextInput::make('button_link')
                     ->default(null),
+                Select::make('menu_id')
+                ->label('Assign to Menu')
+                ->options(Menu::pluck('title', 'id'))
+                ->searchable()
+                ->nullable(),
                 Toggle::make('is_active')
                     ->required(),
             ]);

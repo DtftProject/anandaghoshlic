@@ -21,7 +21,8 @@ class ProductTypeResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
 
     protected static ?string $recordTitleAttribute = 'App\Models\ProductType';
-
+     protected static ?string $navigationParentItem = 'Products';
+    protected static ?string $navigationLabel = 'Types';
     public static function form(Schema $schema): Schema
     {
         return ProductTypeForm::configure($schema);

@@ -17,6 +17,7 @@ use Illuminate\Routing\Middleware\SubstituteBindings;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Geosem42\Filamentor\FilamentorPlugin;
+use BezhanSalleh\FilamentShield\FilamentShieldPlugin;
 
 class AdminPanelProvider extends PanelProvider
 {
@@ -28,8 +29,13 @@ class AdminPanelProvider extends PanelProvider
             ->path('admin')
             ->login()
             ->colors([
-                'primary' => Color::Amber,
+                //'primary' => Color::Amber,
+                'primary' => '#e41e26',   // Ananda Red
+                'secondary' => '#003366', // Deep Blue
+                'gray' => '#f7f7f7',      // Light background
             ])
+            ->brandLogo(asset('storage/settings/01K7ABV559ZPMPFB43JK9WXGN9.png'))
+            //->theme(asset('css/filament/filament-custom.css'))
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
             ->pages([
@@ -57,6 +63,9 @@ class AdminPanelProvider extends PanelProvider
             //  ->plugins([
             //     FilamentorPlugin::make(),
             // ])
-             ->authGuard('admin');
+             ->authGuard('admin')
+               ->plugins([
+                FilamentShieldPlugin::make(),
+            ]);
     }
 }
